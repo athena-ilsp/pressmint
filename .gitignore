@@ -10,3 +10,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Environments and Credentials
+.env
+
+.agents/
